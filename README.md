@@ -25,3 +25,9 @@ index.html (entry point), style.css (responsive design), core.js (business rules
 Replace the existing repository files at the same GitHub Pages URL (especially index.html, app.js, style.css and sw.js). Do not delete the repository or change the URL. The workshop storage key is unchanged; theme preferences use a separate key. Export a backup before updating. Open online and close/reopen the installed app after deployment to allow the updated service worker to activate. No new APK is normally required for this hosted PWA wrapper. Existing offline installations need an online visit to receive the update.
 
 Settings → Themes & Appearance offers original sage, rose, lavender, powder blue, peach, mint and dark mode. Lists and result details scroll independently on normal phone heights; very short screens and long forms can still scroll. Getting started, material preview and backup controls are collapsible.
+
+## Version 2.1
+Fresh installations start with no materials, patterns, orders or business name. The default daily capacity is 20 units. Load sample workshop data is always visible on Home and asks for confirmation. Settings > Local data & backup > Clear all workshop data resets records and business settings after confirmation, retaining the selected theme. Existing saved records are not erased on launch. GitHub Pages repositories on the same origin may share browser local storage.
+
+## Version 2.2: Sample mode
+Load sample workshop data opens a separate practice workspace. Exit / clear sample data discards that workspace and restores regular records. Theme is shared. Existing records from older versions are treated as regular records, since their origin cannot be reliably identified. To remove old demo records, use Clear all workshop data after backing up.
