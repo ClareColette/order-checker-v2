@@ -12,3 +12,17 @@ html,body{height:100%;overflow:hidden;background:var(--outer);color:var(--ink)}.
 @media(max-width:360px){main{padding-left:10px;padding-right:10px}.card{padding:9px}.grid{gap:6px}.theme-choice{gap:5px;padding:6px}.row{gap:5px}.row button{padding:7px}.metrics{font-size:12px}}
 
 .sample-banner{display:flex;align-items:center;flex-wrap:wrap;gap:6px;font-size:14px}.sample-banner button{margin-left:auto;font-size:14px;padding:6px 10px}
+
+/* V2.3: comfortable spacing, scaled to available viewport height. */
+:root{--space:clamp(8px,1.35dvh,14px)}
+main .card{margin-block:var(--space);padding:clamp(11px,1.7dvh,16px)}
+main .grid{gap:var(--space)}
+main .grid .card{margin:0}
+main .actions{gap:var(--space);margin-top:var(--space)}
+main .full{margin-block:calc(var(--space) / 2)}
+main .disclosure{margin-block:var(--space)}
+main[data-page=home] .home-shortcuts{margin-block:var(--space);grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--space)}
+.home-shortcuts button{min-height:clamp(48px,7.2dvh,66px);padding:10px 12px;line-height:1.25;overflow-wrap:anywhere}
+main[data-page=home] h1{margin-bottom:var(--space)}
+main[data-page=home] .foot{margin-block:var(--space)}
+@media(max-height:700px){:root{--space:8px}.home-shortcuts button{min-height:48px;padding:8px 9px}main[data-page=home] .card{padding:10px}main[data-page=home] .foot{margin:5px 0}}
