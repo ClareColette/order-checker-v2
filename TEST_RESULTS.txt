@@ -1,0 +1,13 @@
+PASS valid order
+PASS material shortage
+PASS capacity exceeded
+PASS invalid quantities
+PASS past or current date
+PASS missing pattern
+PASS pending does not commit; confirmation once
+PASS conflict recheck
+PASS cancelled order uses no capacity
+PASS 20 material calculation
+10 tests passed
+
+Version 2: JavaScript syntax checked. Browser/device layout and theme persistence not verified in this environment.
